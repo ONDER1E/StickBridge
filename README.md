@@ -6,7 +6,7 @@ Roblox only listens to keyboards, mice and gamepads. StickBridge runs beside it 
 
 ## Use it
 
-1. Start `StickBridge.exe`. The first time it asks for **ViGEmBus**, a free driver that makes virtual controllers, and opens its page. Install it once.
+1. Download the zip from [Releases](https://github.com/ONDER1E/StickBridge/releases), unpack it and start `StickBridge.exe`. It is not signed, so Windows may warn about an unknown program: "More info", then "Run anyway". Or [build it yourself](#build-it-yourself). The first time it asks for **ViGEmBus**, a free driver that makes virtual controllers, and opens its page. Install it once.
 2. Plug in your flight controls. The stick is ticked by itself. **Tick everything else you want to use:** it all works at the same time.
 3. Go to Roblox. Leave the window open while you fly.
 
